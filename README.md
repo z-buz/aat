@@ -129,22 +129,6 @@ Parola pentru toate: `parola123`. Conturile sunt doar pentru demo și nu trebuie
 | `/planner` | redistribuire și replanificare |
 | `/reports/data`, `/reports/export.xlsx` | rapoarte |
 
-## Raportul Excel
-
-Șase foi: Sumar, Terapeuți, Copii, Ședințe (planificat vs. real), Concedii și zile libere, De verificat.
-
-## Scenariul demo
-
-1. Coordonatorul încarcă orarul din foaia „Demo 10 copii”.
-2. Doi terapeuți, de pe telefon, marchează sosirea și pornesc / opresc ședințe.
-3. Coordonatorul vede actualizarea live.
-4. Un terapeut uită să apese Stop, iar al doilea face preluarea cu motiv.
-5. Se programează un grup de doi copii.
-6. Conducerea exportă în Excel și verifică minutele reale și numărul de ședințe.
-
-## Teste
-
-Testele folosesc o bază separată, **care este golită**. Nu pune aici baza reală.
 
 ```bash
 cd backend
@@ -158,10 +142,3 @@ cd frontend
 npx tsc --noEmit && npm run lint && npm run build
 ```
 
-## Ce urmează
-
-- notificări pentru coordonator
-- funcționare fără internet, cu sincronizare ulterioară
-- rapoarte lunare direct în aplicație
-
-Mulțumim lui Octav Niste (Asociația Autism Transilvania) pentru consultanță.
